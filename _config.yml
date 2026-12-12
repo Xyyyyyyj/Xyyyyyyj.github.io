@@ -1,0 +1,65 @@
+locale: "en-US"
+minimal_mistakes_skin: "default"
+title: "薛雅今"
+title_separator: "-"
+name: "薛雅今"
+description: "薛雅今的作品集。重庆大学机器人工程在读，嵌入式软件实习方向。"
+url: "https://xyyyyyyj.github.io"
+baseurl: ""
+repository: "Xyyyyyyj/Xyyyyyyj.github.io"
+teaser: 
+breadcrumbs: false
+words_per_minute: 160
+comments:
+  provider: false
+show_date: false
+read_time: false
+related: false
+share: false
+atom_feed:
+  hide: true
+search: false
+remote_theme: "mmistakes/minimal-mistakes@4.26.2"
+plugins:
+  - jekyll-include-cache
+author:
+  avatar: "/images/profile.jpg"
+  name: "薛雅今"
+  bio: "嵌入式软件"
+  location: "重庆"
+  employer: "重庆大学 · 机器人工程"
+  email: "20243366@stu.cqu.edu.cn"
+  github: "Xyyyyyyj"
+include:
+  - _pages
+collections:
+  portfolio:
+    output: true
+    permalink: /project/:path/
+defaults:
+  - scope:
+      path: ""
+      type: pages
+    values:
+      layout: single
+      author_profile: true
+      comments: false
+      share: false
+  - scope:
+      path: ""
+      type: portfolio
+    values:
+      layout: single
+      author_profile: true
+      comments: false
+      share: false
+      show_date: false
+footer:
+  links:
+    - label: "简历 PDF"
+      icon: "fas fa-fw fa-file-pdf"
+      url: "/files/resume.pdf"
+# 项目图片和视频：
+# 1. 图片放到 images/projects/项目文件夹/ ，例如 images/projects/wheel-leg/1.jpg
+# 2. 视频文件放到 videos/ ，建议 50MB 以内。更长的视频用 B 站或 YouTube 链接。
+# 3. 打开对应的 _portfolio/*.md，按文件顶部的注释填写 gallery、videos 或 embeds。
