@@ -1,6 +1,6 @@
 ---
 title: "弹跳机器人"
-excerpt: "重庆大学机器人工程课程项目。"
+excerpt: "基于叩甲虫弹跳原理的仿生弹跳机器人，可转向，前进，能够跳至30cm的台阶"
 collection: portfolio
 share: false
 comments: false
@@ -13,4 +13,4 @@ gallery:
 # media_side: right
 ---
 
-重庆大学机器人工程课程项目。
+基于叩甲虫弹跳原理的仿生弹跳机器人，可转向，前进，能够跳至30cm的台阶

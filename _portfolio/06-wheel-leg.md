@@ -1,6 +1,6 @@
 ---
 title: "轮腿机器人"
-excerpt: "重庆大学机器人工程课程项目。"
+excerpt: "基于ESP32-S3的串腿轮腿机器人，可实现跳跃，调腿高，越障，倒地自起等功能"
 collection: portfolio
 share: false
 comments: false
@@ -12,4 +12,4 @@ embeds:
 # media_side: right
 ---
 
-重庆大学机器人工程课程项目。
+基于ESP32-S3的串腿轮腿机器人，可实现跳跃，调腿高，越障，倒地自起等功能

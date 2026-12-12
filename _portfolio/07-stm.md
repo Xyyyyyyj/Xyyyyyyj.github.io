@@ -1,6 +1,6 @@
 ---
 title: "扫描隧道显微镜"
-excerpt: "重庆大学机器人工程课程项目。"
+excerpt: "基于STM32H7通过转换放大隧穿电流进行测距的扫描隧道显微镜，目前仍在开发中"
 collection: portfolio
 share: false
 comments: false
@@ -10,4 +10,4 @@ hide_date: true
 # media_side: right
 ---
 
-重庆大学机器人工程课程项目。
+基于STM32H7通过转换放大隧穿电流进行测距的扫描隧道显微镜，目前仍在开发中
