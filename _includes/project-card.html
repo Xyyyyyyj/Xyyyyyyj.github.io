@@ -1,0 +1,17 @@
+{% assign cover = post.cover %}
+{% if cover %}
+<a class="project-card" href="{{ post.url | relative_url }}">
+  <img src="{{ cover | relative_url }}" alt="">
+  <span>
+    <h2>{{ post.title }}</h2>
+    {% if post.excerpt %}<p>{{ post.excerpt | strip_html | strip_newlines }}</p>{% endif %}
+  </span>
+</a>
+{% else %}
+<a class="project-card project-card--text" href="{{ post.url | relative_url }}">
+  <span>
+    <h2>{{ post.title }}</h2>
+    {% if post.excerpt %}<p>{{ post.excerpt | strip_html | strip_newlines }}</p>{% endif %}
+  </span>
+</a>
+{% endif %}

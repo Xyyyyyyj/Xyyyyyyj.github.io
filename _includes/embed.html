@@ -1,0 +1,18 @@
+{% assign url = include.url %}
+{% if url contains "https://" %}
+  {% assign url = url | split: "https://" | last | split: " " | first %}
+  {% assign url = "https://" | append: url %}
+{% endif %}
+{% if url contains "bilibili.com" %}
+  {% assign bvid = url | split: "BV" | last | split: "/" | first | split: "?" | first | split: "&" | first %}
+  <iframe src="https://player.bilibili.com/player.html?bvid=BV{{ bvid }}&autoplay=0" title="{{ page.title | escape }}" allowfullscreen></iframe>
+{% elsif url contains "youtu.be/" %}
+  {% assign yid = url | split: "youtu.be/" | last | split: "?" | first | split: "&" | first %}
+  <iframe src="https://www.youtube.com/embed/{{ yid }}" title="{{ page.title | escape }}" allowfullscreen></iframe>
+{% elsif url contains "watch?v=" %}
+  {% assign yid = url | split: "watch?v=" | last | split: "&" | first %}
+  <iframe src="https://www.youtube.com/embed/{{ yid }}" title="{{ page.title | escape }}" allowfullscreen></iframe>
+{% elsif url contains "youtube.com/embed/" %}
+  {% assign yid = url | split: "embed/" | last | split: "?" | first %}
+  <iframe src="https://www.youtube.com/embed/{{ yid }}" title="{{ page.title | escape }}" allowfullscreen></iframe>
+{% endif %}

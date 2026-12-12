@@ -2,14 +2,14 @@
 title: "发光魔方 AI 语音"
 excerpt: "实习期间为发光魔方接入 AI 语音，并完成联动控制、TTS 和教学玩法。"
 collection: portfolio
-# 图片放到 images/projects/ai-cube/1.jpg ，再删掉下面两行行首的 #
-# images:
-#   - /images/projects/ai-cube/1.jpg
-# 视频文件放到 videos/ai-cube.mp4（建议 50MB 以内），再删掉行首的 #
-# video: /videos/ai-cube.mp4
-# 或者填 B 站、YouTube 的视频页链接，再删掉行首的 #
-# embed: https://www.bilibili.com/video/BVxxxx
-# 媒体在文字左边还是右边：left 或 right，再删掉行首的 #
+share: false
+comments: false
+hide_date: true
+cover: /images/projects/ai-cube/1.png
+gallery:
+  - /images/projects/ai-cube/1.png
+# 封面是 cover 这一行。要换封面，改这一行。
+# 图片和视频在项目页正文的右边。改成 left 就在左边：
 # media_side: right
 ---
 

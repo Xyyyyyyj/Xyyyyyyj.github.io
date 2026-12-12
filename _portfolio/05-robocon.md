@@ -2,14 +2,11 @@
 title: "Robocon 机器人"
 excerpt: "全国三等奖，电控组。编写激光测距与运球控制，并完成投篮、运球联调。"
 collection: portfolio
-# 图片放到 images/projects/robocon/1.jpg ，再删掉下面两行行首的 #
-# images:
-#   - /images/projects/robocon/1.jpg
-# 视频文件放到 videos/robocon.mp4（建议 50MB 以内），再删掉行首的 #
-# video: /videos/robocon.mp4
-# 或者填 B 站、YouTube 的视频页链接，再删掉行首的 #
-# embed: https://www.bilibili.com/video/BVxxxx
-# 媒体在文字左边还是右边：left 或 right，再删掉行首的 #
+share: false
+comments: false
+hide_date: true
+# 封面是 cover 这一行。要换封面，改这一行。
+# 图片和视频在项目页正文的右边。改成 left 就在左边：
 # media_side: right
 ---
 

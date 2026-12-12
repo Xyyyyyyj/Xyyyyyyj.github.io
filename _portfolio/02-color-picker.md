@@ -2,14 +2,21 @@
 title: "嘉立创星火计划 · 取色器"
 excerpt: "独立完成外观、结构与嵌入式软件，用光谱传感器和 RAL 色卡完成取色。"
 collection: portfolio
-# 图片放到 images/projects/color-picker/1.jpg ，再删掉下面两行行首的 #
-# images:
-#   - /images/projects/color-picker/1.jpg
-# 视频文件放到 videos/color-picker.mp4（建议 50MB 以内），再删掉行首的 #
-# video: /videos/color-picker.mp4
-# 或者填 B 站、YouTube 的视频页链接，再删掉行首的 #
-# embed: https://www.bilibili.com/video/BVxxxx
-# 媒体在文字左边还是右边：left 或 right，再删掉行首的 #
+share: false
+comments: false
+hide_date: true
+cover: /images/projects/color-picker/1.png
+gallery:
+  - /images/projects/color-picker/1.png
+  - /images/projects/color-picker/2.png
+  - /images/projects/color-picker/3.jpg
+  - /images/projects/color-picker/4.jpg
+  - /images/projects/color-picker/5.png
+  - /images/projects/color-picker/6.jpg
+embeds:
+  - https://www.bilibili.com/video/BV1Bzj46EEvq/?share_source=copy_web&vd_source=57ce945ffd2f095cbc17ca9e016c7490
+# 封面是 cover 这一行。要换封面，改这一行。
+# 图片和视频在项目页正文的右边。改成 left 就在左边：
 # media_side: right
 ---
 
