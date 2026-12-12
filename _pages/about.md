@@ -20,7 +20,9 @@ redirect_from:
 
 {% assign projects = site.portfolio | sort: "path" %}
 {% for post in projects %}
-  {% include project-card.html %}
+
+{% include project-card.html %}
+
 {% endfor %}
 
 <h1 id="experience" class="page__title">Experience</h1>
