@@ -38,6 +38,14 @@
   margin-top: 0;
   line-height: 1;
 
+  .page__content & {
+    margin-top: 2em;
+  }
+
+  .page__content &:first-of-type {
+    margin-top: 0;
+  }
+
   & + .page__meta {
     margin-top: -0.5em;
   }

@@ -4,9 +4,6 @@
     <div class="masthead__menu">
       <nav id="site-nav" class="greedy-nav">
         <ul class="visible-links">
-          <li class="masthead__menu-item masthead__menu-item--lg persist {% if page.url == '/' or page.url == '/index.html' %}selected{% endif %}">
-            <a href="{{ base_path }}/">{{ site.title }}</a>
-          </li>
           {% for link in site.data.navigation.main %}
             {% if link.url contains 'http' %}
               {% assign domain = '' %}
@@ -27,3 +24,30 @@
     </div>
   </div>
 </div>
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+  var links = Array.prototype.slice.call(document.querySelectorAll('#site-nav a[href*="#"]'));
+  if (!links.length) return;
+  function sectionId(a) {
+    var href = a.getAttribute('href') || '';
+    var i = href.indexOf('#');
+    return i >= 0 ? href.slice(i + 1) : '';
+  }
+  function mark() {
+    var current = sectionId(links[0]);
+    var line = window.scrollY + 90;
+    links.forEach(function (a) {
+      var el = document.getElementById(sectionId(a));
+      if (!el) return;
+      var top = el.getBoundingClientRect().top + window.scrollY;
+      if (top <= line) current = sectionId(a);
+    });
+    links.forEach(function (a) {
+      a.parentElement.classList.toggle('selected', sectionId(a) === current);
+    });
+  }
+  window.addEventListener('scroll', mark, { passive: true });
+  window.addEventListener('hashchange', mark);
+  mark();
+});
+</script>

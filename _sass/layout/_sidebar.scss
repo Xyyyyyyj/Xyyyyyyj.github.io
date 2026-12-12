@@ -156,10 +156,17 @@
   }
 
   img {
-    max-width: 175px;
+    width: 36px;
+    height: 36px;
+    object-fit: cover;
+    object-position: center 18%;
     border-radius: 50%;
+    box-sizing: border-box;
 
     @include breakpoint($large) {
+      width: 175px;
+      height: 175px;
+      max-width: 175px;
       padding: 5px;
       border: 1px solid var(--global-border-color);
     }

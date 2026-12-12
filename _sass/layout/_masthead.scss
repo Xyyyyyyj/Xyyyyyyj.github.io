@@ -66,12 +66,27 @@
   }
 }
 
+html {
+  scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
 .masthead__menu-item.selected a {
   color: var(--global-text-color);
   font-weight: 700;
   border-bottom: 2px solid var(--global-text-color);
   pointer-events: none; /* Move this here */
   cursor: default; /* Move this here too */
+}
+
+.masthead__menu-item.selected a[href*="#"] {
+  pointer-events: auto;
+  cursor: pointer;
 }
 
 .masthead__menu-item.selected a:hover {
