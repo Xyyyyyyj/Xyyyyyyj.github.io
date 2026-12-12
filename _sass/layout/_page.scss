@@ -449,3 +449,59 @@
   font-size: $type-size-6;
   text-transform: uppercase;
 }
+
+.project {
+  margin: 0 0 2.25rem;
+}
+
+.project__text {
+  min-width: 0;
+
+  > h2:first-child {
+    margin-top: 0;
+  }
+}
+
+.project--has-media {
+  @include breakpoint($large) {
+    display: grid;
+    grid-template-columns: minmax(0, 1.15fr) minmax(200px, 0.85fr);
+    column-gap: 1.5rem;
+    align-items: start;
+  }
+}
+
+.project--media-left.project--has-media {
+  @include breakpoint($large) {
+    .project__media {
+      order: -1;
+    }
+  }
+}
+
+.project__media {
+  margin-top: 0.5rem;
+
+  @include breakpoint($large) {
+    margin-top: 0.2rem;
+  }
+
+  img,
+  video,
+  iframe {
+    display: block;
+    width: 100%;
+    margin: 0 0 0.75rem;
+  }
+
+  img,
+  video {
+    height: auto;
+  }
+
+  iframe {
+    aspect-ratio: 16 / 9;
+    height: auto;
+    border: 0;
+  }
+}

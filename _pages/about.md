@@ -20,8 +20,7 @@ redirect_from:
 
 {% assign projects = site.portfolio | sort: "path" %}
 {% for post in projects %}
-<h2>{{ post.title }}</h2>
-{{ post.content }}
+  {% include project-row.html %}
 {% endfor %}
 
 <h1 id="experience" class="page__title">Experience</h1>

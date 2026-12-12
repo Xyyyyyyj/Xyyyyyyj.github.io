@@ -1,0 +1,57 @@
+{% assign side = post.media_side | default: "right" %}
+{% assign has_media = false %}
+{% if post.image or post.images or post.video or post.videos or post.embed %}
+  {% assign has_media = true %}
+{% endif %}
+
+<article class="project{% if has_media %} project--has-media project--media-{{ side }}{% endif %}">
+  <div class="project__text">
+    <h2>{{ post.title }}</h2>
+    {{ post.content }}
+  </div>
+  {% if has_media %}
+  <div class="project__media">
+    {% if post.image %}
+      {% if post.image contains "://" %}
+        <img src="{{ post.image }}" alt="{{ post.title | escape }}">
+      {% else %}
+        <img src="{{ post.image | relative_url }}" alt="{{ post.title | escape }}">
+      {% endif %}
+    {% endif %}
+    {% for item in post.images %}
+      {% if item contains "://" %}
+        <img src="{{ item }}" alt="{{ post.title | escape }}">
+      {% else %}
+        <img src="{{ item | relative_url }}" alt="{{ post.title | escape }}">
+      {% endif %}
+    {% endfor %}
+    {% if post.video %}
+      {% if post.video contains "://" %}
+        <video src="{{ post.video }}" controls playsinline preload="metadata"></video>
+      {% else %}
+        <video src="{{ post.video | relative_url }}" controls playsinline preload="metadata"></video>
+      {% endif %}
+    {% endif %}
+    {% for item in post.videos %}
+      {% if item contains "://" %}
+        <video src="{{ item }}" controls playsinline preload="metadata"></video>
+      {% else %}
+        <video src="{{ item | relative_url }}" controls playsinline preload="metadata"></video>
+      {% endif %}
+    {% endfor %}
+    {% if post.embed contains "bilibili.com" %}
+      {% assign bvid = post.embed | split: "BV" | last | split: "/" | first | split: "?" | first | split: "&" | first %}
+      <iframe src="https://player.bilibili.com/player.html?bvid=BV{{ bvid }}&autoplay=0" title="{{ post.title | escape }}" allowfullscreen></iframe>
+    {% elsif post.embed contains "youtu.be/" %}
+      {% assign yid = post.embed | split: "youtu.be/" | last | split: "?" | first | split: "&" | first %}
+      <iframe src="https://www.youtube.com/embed/{{ yid }}" title="{{ post.title | escape }}" allowfullscreen></iframe>
+    {% elsif post.embed contains "watch?v=" %}
+      {% assign yid = post.embed | split: "watch?v=" | last | split: "&" | first %}
+      <iframe src="https://www.youtube.com/embed/{{ yid }}" title="{{ post.title | escape }}" allowfullscreen></iframe>
+    {% elsif post.embed contains "youtube.com/embed/" %}
+      {% assign yid = post.embed | split: "embed/" | last | split: "?" | first %}
+      <iframe src="https://www.youtube.com/embed/{{ yid }}" title="{{ post.title | escape }}" allowfullscreen></iframe>
+    {% endif %}
+  </div>
+  {% endif %}
+</article>

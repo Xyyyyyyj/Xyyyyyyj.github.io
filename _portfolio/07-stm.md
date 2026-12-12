@@ -2,18 +2,15 @@
 title: "扫描隧道显微镜"
 excerpt: "重庆大学机器人工程课程项目。"
 collection: portfolio
+# 图片放到 images/projects/stm/1.jpg ，再删掉下面两行行首的 #
+# images:
+#   - /images/projects/stm/1.jpg
+# 视频文件放到 videos/stm.mp4（建议 50MB 以内），再删掉行首的 #
+# video: /videos/stm.mp4
+# 或者填 B 站、YouTube 的视频页链接，再删掉行首的 #
+# embed: https://www.bilibili.com/video/BVxxxx
+# 媒体在文字左边还是右边：left 或 right，再删掉行首的 #
+# media_side: right
 ---
 
 重庆大学机器人工程课程项目。
-
-<!--
-图片：上传到 images/projects/stm/1.jpg 后，在正文加上
-<img src="/images/projects/stm/1.jpg" alt="">
-
-视频文件：上传到 files/stm.mp4（建议 50MB 以内）后，在正文加上
-<video src="/files/stm.mp4" controls width="100%"></video>
-
-B 站：把 BVxxxx 换成自己的 BV 号
-<iframe src="https://player.bilibili.com/player.html?bvid=BVxxxx&autoplay=0" width="100%" height="400" frameborder="0" allowfullscreen></iframe>
--->
-
