@@ -1,9 +1,11 @@
 ---
-layout: single
-title: 经历
+layout: archive
+title: "经历"
 permalink: /experience/
 author_profile: true
 ---
+
+{% include base_path %}
 
 ## 深圳市原理空间科技有限公司
 

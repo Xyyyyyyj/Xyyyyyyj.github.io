@@ -1,9 +1,18 @@
+# The following is the order of the links in the header of the website.
+#
+# Changing the order here will adjust the order and you can also add additional
+# links. Removing a link prevents it from showing in the header, but does not
+# prevent it from being included in the site.
+
 main:
   - title: "关于"
     url: /
+
   - title: "项目"
-    url: /projects/
+    url: /portfolio/
+
   - title: "经历"
     url: /experience/
+
   - title: "教育"
     url: /education/

@@ -1,9 +1,11 @@
 ---
-layout: single
-title: 教育
+layout: archive
+title: "教育"
 permalink: /education/
 author_profile: true
 ---
+
+{% include base_path %}
 
 ## 重庆大学 · 国家卓越工程师学院
 
