@@ -13,6 +13,8 @@ gallery:
   - /images/projects/color-picker/4.jpg
   - /images/projects/color-picker/5.png
   - /images/projects/color-picker/6.jpg
+  - /images/projects/color-picker/7.jpg
+  - /images/projects/color-picker/1.mp4
 embeds:
   - https://www.bilibili.com/video/BV1Bzj46EEvq/?share_source=copy_web&vd_source=57ce945ffd2f095cbc17ca9e016c7490
 # 封面是 cover 这一行。要换封面，改这一行。
