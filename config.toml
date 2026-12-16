@@ -1,0 +1,49 @@
+baseURL = "https://xyyyyyyj.github.io/"
+languageCode = "zh-cn"
+title = "薛雅今"
+theme = "github-style"
+pygmentsCodeFences = true
+pygmentsUseClasses = true
+
+[markup]
+  [markup.goldmark]
+    [markup.goldmark.renderer]
+      unsafe = true
+
+[params]
+  author = "薛雅今"
+  description = "重庆大学机器人工程在读，做嵌入式软件。"
+  github = "Xyyyyyyj"
+  email = "20243366@stu.cqu.edu.cn"
+  url = "https://xyyyyyyj.github.io"
+  keywords = "嵌入式, 机器人, 重庆大学"
+  rss = true
+  lastmod = true
+  favicon = "/images/github-mark.png"
+  avatar = "/images/avatar.jpg"
+  headerIcon = "/images/github-mark-white.png"
+  location = "重庆"
+  userStatusEmoji = "🤖"
+  enableGitalk = false
+  enableSearch = true
+  custom_css = ["css/gallery.css"]
+  defer_custom_js = ["js/gallery.js"]
+
+  [[params.links]]
+    title = "电话"
+    href = "tel:18059378520"
+  [[params.links]]
+    title = "简历"
+    href = "/files/resume.pdf"
+
+[frontmatter]
+  lastmod = ["lastmod", ":fileModTime", ":default"]
+
+[outputs]
+  home = ["HTML", "JSON"]
+
+[outputFormats]
+  [outputFormats.JSON]
+    mediaType = "application/json"
+    baseName = "index"
+    isPlainText = false

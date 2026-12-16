@@ -1,0 +1,47 @@
+{{- $items := .Page.Params.media -}}
+{{- if $items -}}
+{{- $videos := slice -}}
+{{- $images := slice -}}
+{{- range $items -}}
+  {{- $kind := .type | default "image" -}}
+  {{- if or (eq $kind "video") (eq $kind "embed") -}}
+    {{- $videos = $videos | append . -}}
+  {{- else -}}
+    {{- $images = $images | append . -}}
+  {{- end -}}
+{{- end -}}
+{{- $ordered := slice -}}
+{{- range $videos }}{{ $ordered = $ordered | append . }}{{ end -}}
+{{- range $images }}{{ $ordered = $ordered | append . }}{{ end -}}
+{{- $total := len $ordered -}}
+<div class="media-gallery" data-gallery tabindex="0">
+  <div class="media-gallery__stage">
+    {{- range $index, $item := $ordered -}}
+      {{- $kind := $item.type | default "image" -}}
+      {{- $src := $item.src -}}
+      <div class="media-gallery__slide{{ if eq $index 0 }} is-active{{ end }}" data-kind="{{ $kind }}">
+        {{- if eq $kind "video" -}}
+          <video src="{{ $src | relURL }}" controls playsinline preload="metadata"></video>
+        {{- else if eq $kind "embed" -}}
+          {{- $bvid := replaceRE ".*?(BV[0-9A-Za-z]+).*" "${1}" $src -}}
+          {{- $player := printf "https://player.bilibili.com/player.html?bvid=%s&autoplay=0" $bvid -}}
+          <iframe data-src="{{ $player }}" {{ if eq $index 0 }}src="{{ $player }}"{{ end }} allowfullscreen title="视频"></iframe>
+        {{- else -}}
+          <img src="{{ $src | relURL }}" alt="{{ $item.alt | default $.Page.Title }}">
+        {{- end -}}
+      </div>
+    {{- end -}}
+    {{- if gt $total 1 -}}
+    <button type="button" class="media-gallery__btn media-gallery__btn--prev" data-prev aria-label="上一张">
+      <svg viewBox="0 0 16 16" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M9.78 12.78a.75.75 0 01-1.06 0L4.47 8.53a.75.75 0 010-1.06l4.25-4.25a.75.75 0 111.06 1.06L6.06 8l3.72 3.72a.75.75 0 010 1.06z"></path></svg>
+    </button>
+    <button type="button" class="media-gallery__btn media-gallery__btn--next" data-next aria-label="下一张">
+      <svg viewBox="0 0 16 16" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M6.22 3.22a.75.75 0 011.06 0l4.25 4.25a.75.75 0 010 1.06l-4.25 4.25a.75.75 0 01-1.06-1.06L9.94 8 6.22 4.28a.75.75 0 010-1.06z"></path></svg>
+    </button>
+    {{- end -}}
+  </div>
+  {{- if gt $total 1 -}}
+  <p class="media-gallery__count"><span data-current>1</span> / {{ $total }}</p>
+  {{- end -}}
+</div>
+{{- end -}}
